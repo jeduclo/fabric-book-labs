@@ -1,0 +1,17 @@
+// Break and fix, Lab 9.12: each measure is wrong. The right total is in the guide.
+Broken Average = AVERAGE ( sales[TotalExcludingTax] )                     // wanted: the average per invoice
+Broken Share = DIVIDE ( [Total Sales], [Total Sales] )                    // wanted: each territory's share of all sales
+Broken Margin = AVERAGEX ( sales, DIVIDE ( sales[Profit], sales[TotalExcludingTax] ) )   // wanted: total profit / total sales
+Broken Previous = CALCULATE ( [Total Sales], PREVIOUSMONTH ( sales[InvoiceDateKey] ) )   // wanted: works on a month axis
+
+// Lab 9.8: window and information functions
+Moving Average 3M =
+AVERAGEX (
+    WINDOW ( -2, REL, 0, REL, ALLSELECTED ( 'date'[CYMonthNumber], 'date'[MonthName] ), ORDERBY ( 'date'[CYMonthNumber] ) ),
+    [Total Sales]
+)
+Change From Previous Row =
+VAR p = CALCULATE ( [Total Sales], OFFSET ( -1, ALLSELECTED ( 'date'[CYMonthNumber], 'date'[MonthName] ), ORDERBY ( 'date'[CYMonthNumber] ) ) )
+RETURN IF ( NOT ISBLANK ( p ), [Total Sales] - p )
+Month Rank = IF ( ISINSCOPE ( 'date'[MonthName] ), RANKX ( ALLSELECTED ( 'date'[CYMonthNumber], 'date'[MonthName] ), [Total Sales] ) )
+Selected Territory = IF ( HASONEVALUE ( city[SalesTerritory] ), VALUES ( city[SalesTerritory] ), "Several territories" )

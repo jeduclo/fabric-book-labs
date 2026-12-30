@@ -1,0 +1,22 @@
+// Break and fix, Lab 8.7. Four faults, on the tables from Lab 8.3.
+
+// Fault 1. Must return 8 sensors
+SensorClean | where Zone == "cold" | distinct sensor_id | count
+
+// Fault 2. Must return 57
+SensorClean | where zone == "Cold" and temperature > 6 | count
+
+// Fault 3. Must return S03 = 9 and S07 = 2
+SensorClean
+| where zone == "cold"
+| summarize avg_temp = avg(temperature) by sensor_id, bin(event_time, 5)
+| where avg_temp > 6
+| summarize hot_windows = count() by sensor_id
+
+// Fault 4. The policy is accepted or refused, and FixAlerts stays empty. Find out why, then make the last line return 1
+.create table FixAlerts (event_id: string, sensor_id: string, temperature: string)
+.alter table FixAlerts policy update @'[{"IsEnabled": true, "Source": "SensorReadings", "Query": "SensorReadings | where zone == \"cold\" and temperature > 6 | project event_id, sensor_id, temperature", "IsTransactional": false}]'
+.ingest inline into table SensorReadings <| fix-001,S01,Store 1,cold,2026-01-13T00:00:00Z,9.9,45
+FixAlerts | count
+// Where failures are kept
+.show ingestion failures | where Table == "FixAlerts" | top 5 by FailedOn desc
