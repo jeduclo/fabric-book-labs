@@ -87,5 +87,221 @@
       "rows": 200,
       "yes": 31
     }
+  },
+  "ch05": {
+    "dim_customer": 425,
+    "dim_employee": 30,
+    "salespeople": 12,
+    "dim_stockitem": 144,
+    "chilled_items": 12,
+    "dim_city": 40
+  },
+  "ch06": {
+    "by_day": {
+      "20260105": {
+        "raw": 784,
+        "after_dedupe": 772,
+        "rejected": 14,
+        "inserted": 758,
+        "updated": 0
+      },
+      "20260106": {
+        "raw": 841,
+        "after_dedupe": 829,
+        "rejected": 14,
+        "inserted": 796,
+        "updated": 19
+      },
+      "20260107": {
+        "raw": 836,
+        "after_dedupe": 824,
+        "rejected": 14,
+        "inserted": 781,
+        "updated": 29
+      },
+      "20260108": {
+        "raw": 879,
+        "after_dedupe": 867,
+        "rejected": 14,
+        "inserted": 784,
+        "updated": 69
+      },
+      "20260109": {
+        "raw": 930,
+        "after_dedupe": 917,
+        "rejected": 14,
+        "inserted": 780,
+        "updated": 123
+      }
+    },
+    "target_rows": 3899,
+    "rejected_rows": 70,
+    "late_lines": 108,
+    "missing_customer": 50,
+    "amount": 1562716.42,
+    "amount_not_cancelled": 1545483.95,
+    "status": {
+      "OPEN": 3659,
+      "SHIPPED": 203,
+      "CANCELLED": 37
+    }
+  },
+  "ch08": {
+    "hopping_10_5_over_6": 10,
+    "alerts_with_repeats": 57,
+    "raw": 29040,
+    "distinct": 28740,
+    "sensors": 20,
+    "cold_over_6": 57,
+    "over_by_sensor": {
+      "S03": 45,
+      "S07": 12
+    },
+    "first_last": {
+      "S03": [
+        "2026-01-12 10:00:00",
+        "2026-01-12 10:44:00"
+      ],
+      "S07": [
+        "2026-01-12 16:40:00",
+        "2026-01-12 16:51:00"
+      ]
+    },
+    "five_min_windows_avg_over_6": 11,
+    "five_min_by_sensor": {
+      "S03": 9,
+      "S07": 2
+    },
+    "avg_cold": 3.03,
+    "avg_dry": 19.0
+  },
+  "ch09": {
+    "bridge_rows": 24,
+    "target_rows": 60,
+    "target_total": 104014000.0,
+    "attainment": 1.0086,
+    "employee_territories": {
+      "1": [
+        "Prairies"
+      ],
+      "2": [
+        "Atlantic",
+        "Central"
+      ],
+      "3": [
+        "Central",
+        "Prairies",
+        "West"
+      ],
+      "4": [
+        "Central"
+      ],
+      "5": [
+        "Central",
+        "Prairies",
+        "West"
+      ],
+      "6": [
+        "Central",
+        "East",
+        "West"
+      ],
+      "7": [
+        "Atlantic",
+        "Prairies"
+      ],
+      "8": [
+        "Central",
+        "Prairies",
+        "West"
+      ],
+      "9": [
+        "Central",
+        "East",
+        "West"
+      ],
+      "10": [
+        "Central"
+      ],
+      "11": [
+        "East"
+      ],
+      "12": [
+        "Central"
+      ]
+    },
+    "territory_sales": {
+      "Atlantic": 15595576.48,
+      "Central": 25944598.96,
+      "East": 20856233.23,
+      "Prairies": 23879570.29,
+      "Unknown": 37033.6,
+      "West": 18632314.55
+    },
+    "sales_in_covered_territories": {
+      "1": 23879570.29,
+      "2": 41540175.44,
+      "3": 68456483.8,
+      "4": 25944598.96,
+      "5": 68456483.8,
+      "6": 65433146.74,
+      "7": 39475146.77,
+      "8": 68456483.8,
+      "9": 65433146.74,
+      "10": 25944598.96,
+      "11": 20856233.23,
+      "12": 25944598.96
+    },
+    "ytd_june": 46076533.97,
+    "june": 10597523.97,
+    "may": 10072348.54,
+    "june_mom": 0.0521,
+    "q3": 17842916.21,
+    "invoices": 90000,
+    "avg_invoice": 1166.06,
+    "large_invoices_over_5000": 2109,
+    "qty_ge_12_sales": 49015154.4
+  },
+  "ch11": {
+    "reviews": 300,
+    "labels": {
+      "positive": 151,
+      "negative": 100,
+      "neutral": 49
+    },
+    "members": 4000,
+    "churned": 1011,
+    "vector_top2": {
+      "something to keep me dry in the rain": [
+        [
+          "Rain jacket",
+          0.059
+        ],
+        [
+          "Dry bag",
+          0.43
+        ]
+      ],
+      "cook a hot meal outdoors": [
+        [
+          "Camp stove",
+          0.142
+        ],
+        [
+          "Sleeping bag",
+          0.54
+        ]
+      ],
+      "gear for a canoe trip on water": [
+        [
+          "Paddle",
+          0.125
+        ],
+        [
+          "Dry bag",
+          0.262
+        ]
+      ]
+    }
   }
 }

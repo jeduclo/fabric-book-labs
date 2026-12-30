@@ -1,0 +1,301 @@
+ReviewID,StockItemKey,CustomerID,ReviewText,TrueLabel
+1,144,1263,I received the trail mix (chilled) on Tuesday.,neutral
+2,70,1380,I want a refund for this steel bottle. It arrived damaged.,negative
+3,74,1223,I want a refund for this rain jacket. It arrived damaged.,negative
+4,9,1364,"The canvas tent is light, solid and worth the price.",positive
+5,20,1229,"Poor quality sleeping bag, the seams came apart.",negative
+6,63,1037,Fast delivery and the steel bottle works perfectly.,positive
+7,82,1319,I want a refund for this rain jacket. It arrived damaged.,negative
+8,112,1290,"Poor quality paddle, the seams came apart.",negative
+9,55,1152,"The enamel mug is light, solid and worth the price.",positive
+10,118,1305,"Great paddle, I bought a second one for my sister.",positive
+11,32,1359,I received the trail backpack on Tuesday.,neutral
+12,61,1272,"The steel bottle is light, solid and worth the price.",positive
+13,58,1194,The enamel mug broke on the first trip. Very disappointed.,negative
+14,106,1122,"Poor quality fleece hat, the seams came apart.",negative
+15,129,1377,"Great dry bag, I bought a second one for my sister.",positive
+16,139,1316,"Le trail mix (chilled) est arrive casse, je suis tres decu.",negative
+17,21,1211,"Great sleeping bag, I bought a second one for my sister.",positive
+18,61,1184,"Le steel bottle est excellent, je le recommande.",positive
+19,82,1101,I want a refund for this rain jacket. It arrived damaged.,negative
+20,52,1134,I received the enamel mug on Tuesday.,neutral
+21,73,1225,Love this rain jacket. It held up through a week of rain.,positive
+22,18,1282,I received the sleeping bag on Tuesday.,neutral
+23,28,1219,"The trail backpack is light, solid and worth the price.",positive
+24,85,1037,Fast delivery and the wool socks works perfectly.,positive
+25,107,1084,"Great fleece hat, I bought a second one for my sister.",positive
+26,48,1196,"Great camp stove, I bought a second one for my sister.",positive
+27,40,1293,Fast delivery and the camp stove works perfectly.,positive
+28,107,1367,Love this fleece hat. It held up through a week of rain.,positive
+29,118,1257,Fast delivery and the paddle works perfectly.,positive
+30,76,1318,"Le rain jacket est excellent, je le recommande.",positive
+31,5,1372,Fast delivery and the canvas tent works perfectly.,positive
+32,28,1238,"Great trail backpack, I bought a second one for my sister.",positive
+33,31,1113,This trail backpack is for my brother. He has not used it yet.,neutral
+34,58,1088,"Le enamel mug est excellent, je le recommande.",positive
+35,60,1110,"The enamel mug is light, solid and worth the price.",positive
+36,128,1339,"Le dry bag est arrive casse, je suis tres decu.",negative
+37,25,1385,The trail backpack broke on the first trip. Very disappointed.,negative
+38,82,1314,The rain jacket is much worse than the photos. Avoid it.,negative
+39,6,1127,"Le canvas tent est excellent, je le recommande.",positive
+40,108,1150,The fleece hat is much worse than the photos. Avoid it.,negative
+41,101,1011,Fast delivery and the fleece hat works perfectly.,positive
+42,81,1196,The rain jacket broke on the first trip. Very disappointed.,negative
+43,43,1321,The camp stove broke on the first trip. Very disappointed.,negative
+44,47,1386,I received the camp stove on Tuesday.,neutral
+45,134,1113,"The trail mix (chilled) is light, solid and worth the price.",positive
+46,82,1240,The rain jacket is much worse than the photos. Avoid it.,negative
+47,51,1245,"Poor quality enamel mug, the seams came apart.",negative
+48,63,1264,"Great steel bottle, I bought a second one for my sister.",positive
+49,5,1386,This canvas tent is for my brother. He has not used it yet.,neutral
+50,124,1082,"Le dry bag est arrive casse, je suis tres decu.",negative
+51,24,1023,The sleeping bag is much worse than the photos. Avoid it.,negative
+52,6,1022,Fast delivery and the canvas tent works perfectly.,positive
+53,1,1371,Love this canvas tent. It held up through a week of rain.,positive
+54,12,1376,"The canvas tent is light, solid and worth the price.",positive
+55,59,1286,"Le enamel mug est arrive casse, je suis tres decu.",negative
+56,12,1299,"The canvas tent is light, solid and worth the price.",positive
+57,78,1287,The rain jacket is a medium size and comes in a carton.,neutral
+58,126,1042,"The dry bag is light, solid and worth the price.",positive
+59,21,1283,I want a refund for this sleeping bag. It arrived damaged.,negative
+60,84,1181,"The rain jacket is light, solid and worth the price.",positive
+61,68,1339,"The steel bottle is light, solid and worth the price.",positive
+62,85,1103,Love this wool socks. It held up through a week of rain.,positive
+63,64,1362,"Le steel bottle est excellent, je le recommande.",positive
+64,10,1293,"Poor quality canvas tent, the seams came apart.",negative
+65,62,1275,"Le steel bottle est excellent, je le recommande.",positive
+66,130,1036,Fast delivery and the dry bag works perfectly.,positive
+67,111,1174,"Poor quality paddle, the seams came apart.",negative
+68,76,1154,"The rain jacket is light, solid and worth the price.",positive
+69,92,1347,"Poor quality wool socks, the seams came apart.",negative
+70,34,1084,"Poor quality trail backpack, the seams came apart.",negative
+71,20,1068,"Poor quality sleeping bag, the seams came apart.",negative
+72,77,1283,"Le rain jacket est arrive casse, je suis tres decu.",negative
+73,71,1001,I want a refund for this steel bottle. It arrived damaged.,negative
+74,141,1244,Fast delivery and the trail mix (chilled) works perfectly.,positive
+75,118,1227,"The paddle is light, solid and worth the price.",positive
+76,14,1156,I received the sleeping bag on Tuesday.,neutral
+77,142,1385,I want a refund for this trail mix (chilled). It arrived damaged.,negative
+78,95,1048,The wool socks is a medium size and comes in a carton.,neutral
+79,130,1127,I want a refund for this dry bag. It arrived damaged.,negative
+80,46,1203,Love this camp stove. It held up through a week of rain.,positive
+81,62,1165,I want a refund for this steel bottle. It arrived damaged.,negative
+82,70,1177,The steel bottle broke on the first trip. Very disappointed.,negative
+83,103,1353,I want a refund for this fleece hat. It arrived damaged.,negative
+84,118,1279,I received the paddle on Tuesday.,neutral
+85,87,1342,"Great wool socks, I bought a second one for my sister.",positive
+86,101,1029,Love this fleece hat. It held up through a week of rain.,positive
+87,60,1135,"Le enamel mug est excellent, je le recommande.",positive
+88,124,1140,"Great dry bag, I bought a second one for my sister.",positive
+89,103,1011,"Poor quality fleece hat, the seams came apart.",negative
+90,3,1383,I want a refund for this canvas tent. It arrived damaged.,negative
+91,105,1210,"The fleece hat is light, solid and worth the price.",positive
+92,91,1272,"Le wool socks est arrive casse, je suis tres decu.",negative
+93,121,1363,Fast delivery and the dry bag works perfectly.,positive
+94,58,1068,"Le enamel mug est arrive casse, je suis tres decu.",negative
+95,71,1231,"Great steel bottle, I bought a second one for my sister.",positive
+96,87,1173,Fast delivery and the wool socks works perfectly.,positive
+97,50,1025,"Le enamel mug est excellent, je le recommande.",positive
+98,131,1150,"Poor quality dry bag, the seams came apart.",negative
+99,21,1058,"The sleeping bag is light, solid and worth the price.",positive
+100,14,1255,"Poor quality sleeping bag, the seams came apart.",negative
+101,24,1398,"Poor quality sleeping bag, the seams came apart.",negative
+102,93,1389,"The wool socks is light, solid and worth the price.",positive
+103,60,1354,I want a refund for this enamel mug. It arrived damaged.,negative
+104,129,1163,Love this dry bag. It held up through a week of rain.,positive
+105,5,1196,I want a refund for this canvas tent. It arrived damaged.,negative
+106,130,1151,The dry bag is much worse than the photos. Avoid it.,negative
+107,15,1190,"The sleeping bag is light, solid and worth the price.",positive
+108,105,1158,"The fleece hat is light, solid and worth the price.",positive
+109,139,1362,"The trail mix (chilled) is light, solid and worth the price.",positive
+110,125,1305,"The dry bag is light, solid and worth the price.",positive
+111,88,1094,"Poor quality wool socks, the seams came apart.",negative
+112,106,1050,Love this fleece hat. It held up through a week of rain.,positive
+113,92,1098,Fast delivery and the wool socks works perfectly.,positive
+114,116,1176,"Poor quality paddle, the seams came apart.",negative
+115,7,1224,"Great canvas tent, I bought a second one for my sister.",positive
+116,134,1211,"The trail mix (chilled) is light, solid and worth the price.",positive
+117,106,1208,The fleece hat is a medium size and comes in a carton.,neutral
+118,25,1163,The trail backpack is a medium size and comes in a carton.,neutral
+119,133,1323,"The trail mix (chilled) is light, solid and worth the price.",positive
+120,11,1240,"Le canvas tent est arrive casse, je suis tres decu.",negative
+121,69,1209,"Poor quality steel bottle, the seams came apart.",negative
+122,42,1020,"Great camp stove, I bought a second one for my sister.",positive
+123,68,1076,"Le steel bottle est excellent, je le recommande.",positive
+124,98,1222,I received the fleece hat on Tuesday.,neutral
+125,2,1377,I want a refund for this canvas tent. It arrived damaged.,negative
+126,4,1254,"Poor quality canvas tent, the seams came apart.",negative
+127,22,1080,"The sleeping bag is light, solid and worth the price.",positive
+128,83,1245,"Poor quality rain jacket, the seams came apart.",negative
+129,135,1278,"Le trail mix (chilled) est excellent, je le recommande.",positive
+130,19,1212,"Le sleeping bag est arrive casse, je suis tres decu.",negative
+131,46,1140,Fast delivery and the camp stove works perfectly.,positive
+132,22,1392,The sleeping bag is a medium size and comes in a carton.,neutral
+133,76,1113,"The rain jacket is light, solid and worth the price.",positive
+134,21,1397,Fast delivery and the sleeping bag works perfectly.,positive
+135,76,1088,I want a refund for this rain jacket. It arrived damaged.,negative
+136,94,1281,"Le wool socks est arrive casse, je suis tres decu.",negative
+137,108,1380,"Le fleece hat est arrive casse, je suis tres decu.",negative
+138,71,1201,I received the steel bottle on Tuesday.,neutral
+139,82,1032,The rain jacket is much worse than the photos. Avoid it.,negative
+140,39,1105,"Le camp stove est excellent, je le recommande.",positive
+141,57,1276,"The enamel mug is light, solid and worth the price.",positive
+142,63,1345,I received the steel bottle on Tuesday.,neutral
+143,67,1111,"Le steel bottle est excellent, je le recommande.",positive
+144,126,1168,"Le dry bag est excellent, je le recommande.",positive
+145,130,1254,Love this dry bag. It held up through a week of rain.,positive
+146,39,1168,The camp stove is a medium size and comes in a carton.,neutral
+147,4,1006,The canvas tent is a medium size and comes in a carton.,neutral
+148,15,1250,"Le sleeping bag est excellent, je le recommande.",positive
+149,47,1382,Love this camp stove. It held up through a week of rain.,positive
+150,132,1231,"Le dry bag est arrive casse, je suis tres decu.",negative
+151,142,1245,"The trail mix (chilled) is light, solid and worth the price.",positive
+152,99,1049,"Le fleece hat est excellent, je le recommande.",positive
+153,6,1270,"Great canvas tent, I bought a second one for my sister.",positive
+154,68,1394,I received the steel bottle on Tuesday.,neutral
+155,19,1379,"The sleeping bag is light, solid and worth the price.",positive
+156,133,1279,Love this trail mix (chilled). It held up through a week of rain.,positive
+157,112,1139,"The paddle is light, solid and worth the price.",positive
+158,72,1116,The steel bottle broke on the first trip. Very disappointed.,negative
+159,47,1234,"Great camp stove, I bought a second one for my sister.",positive
+160,5,1397,"Le canvas tent est excellent, je le recommande.",positive
+161,14,1172,I want a refund for this sleeping bag. It arrived damaged.,negative
+162,138,1293,The trail mix (chilled) is much worse than the photos. Avoid it.,negative
+163,58,1265,"Le enamel mug est excellent, je le recommande.",positive
+164,15,1317,I received the sleeping bag on Tuesday.,neutral
+165,128,1247,"Great dry bag, I bought a second one for my sister.",positive
+166,76,1276,Fast delivery and the rain jacket works perfectly.,positive
+167,135,1374,Love this trail mix (chilled). It held up through a week of rain.,positive
+168,107,1236,I want a refund for this fleece hat. It arrived damaged.,negative
+169,110,1145,"The paddle is light, solid and worth the price.",positive
+170,140,1371,This trail mix (chilled) is for my brother. He has not used it yet.,neutral
+171,113,1088,The paddle is a medium size and comes in a carton.,neutral
+172,142,1266,Love this trail mix (chilled). It held up through a week of rain.,positive
+173,70,1099,The steel bottle broke on the first trip. Very disappointed.,negative
+174,79,1103,I want a refund for this rain jacket. It arrived damaged.,negative
+175,118,1063,This paddle is for my brother. He has not used it yet.,neutral
+176,10,1306,The canvas tent is a medium size and comes in a carton.,neutral
+177,30,1202,The trail backpack is a medium size and comes in a carton.,neutral
+178,136,1041,"Poor quality trail mix (chilled), the seams came apart.",negative
+179,13,1263,I received the sleeping bag on Tuesday.,neutral
+180,56,1223,"The enamel mug is light, solid and worth the price.",positive
+181,93,1099,"Poor quality wool socks, the seams came apart.",negative
+182,34,1255,Love this trail backpack. It held up through a week of rain.,positive
+183,52,1146,I received the enamel mug on Tuesday.,neutral
+184,68,1184,"Le steel bottle est excellent, je le recommande.",positive
+185,80,1131,Fast delivery and the rain jacket works perfectly.,positive
+186,92,1002,"Great wool socks, I bought a second one for my sister.",positive
+187,85,1126,The wool socks broke on the first trip. Very disappointed.,negative
+188,48,1012,"The camp stove is light, solid and worth the price.",positive
+189,71,1036,I want a refund for this steel bottle. It arrived damaged.,negative
+190,18,1264,This sleeping bag is for my brother. He has not used it yet.,neutral
+191,69,1393,The steel bottle is a medium size and comes in a carton.,neutral
+192,84,1266,Love this rain jacket. It held up through a week of rain.,positive
+193,10,1142,The canvas tent is a medium size and comes in a carton.,neutral
+194,26,1127,The trail backpack is much worse than the photos. Avoid it.,negative
+195,11,1373,I want a refund for this canvas tent. It arrived damaged.,negative
+196,114,1224,I want a refund for this paddle. It arrived damaged.,negative
+197,74,1229,"Le rain jacket est excellent, je le recommande.",positive
+198,78,1032,Fast delivery and the rain jacket works perfectly.,positive
+199,13,1178,The sleeping bag is much worse than the photos. Avoid it.,negative
+200,113,1143,I want a refund for this paddle. It arrived damaged.,negative
+201,32,1060,"The trail backpack is light, solid and worth the price.",positive
+202,68,1327,Fast delivery and the steel bottle works perfectly.,positive
+203,61,1102,The steel bottle is much worse than the photos. Avoid it.,negative
+204,31,1294,Fast delivery and the trail backpack works perfectly.,positive
+205,84,1245,Love this rain jacket. It held up through a week of rain.,positive
+206,9,1375,"The canvas tent is light, solid and worth the price.",positive
+207,33,1282,The trail backpack broke on the first trip. Very disappointed.,negative
+208,85,1397,"Le wool socks est excellent, je le recommande.",positive
+209,110,1324,"Poor quality paddle, the seams came apart.",negative
+210,55,1111,The enamel mug is much worse than the photos. Avoid it.,negative
+211,18,1297,I received the sleeping bag on Tuesday.,neutral
+212,66,1391,"Le steel bottle est excellent, je le recommande.",positive
+213,6,1156,"The canvas tent is light, solid and worth the price.",positive
+214,42,1276,The camp stove is much worse than the photos. Avoid it.,negative
+215,67,1036,This steel bottle is for my brother. He has not used it yet.,neutral
+216,6,1054,The canvas tent is much worse than the photos. Avoid it.,negative
+217,143,1176,"Le trail mix (chilled) est excellent, je le recommande.",positive
+218,86,1073,I received the wool socks on Tuesday.,neutral
+219,84,1309,"Le rain jacket est excellent, je le recommande.",positive
+220,42,1290,"Great camp stove, I bought a second one for my sister.",positive
+221,115,1241,Love this paddle. It held up through a week of rain.,positive
+222,47,1136,The camp stove is much worse than the photos. Avoid it.,negative
+223,93,1080,"Great wool socks, I bought a second one for my sister.",positive
+224,44,1105,Fast delivery and the camp stove works perfectly.,positive
+225,129,1102,Love this dry bag. It held up through a week of rain.,positive
+226,23,1200,Love this sleeping bag. It held up through a week of rain.,positive
+227,17,1206,I received the sleeping bag on Tuesday.,neutral
+228,70,1125,"Le steel bottle est excellent, je le recommande.",positive
+229,79,1189,The rain jacket is a medium size and comes in a carton.,neutral
+230,112,1333,"Le paddle est arrive casse, je suis tres decu.",negative
+231,17,1126,The sleeping bag is a medium size and comes in a carton.,neutral
+232,14,1283,"Poor quality sleeping bag, the seams came apart.",negative
+233,4,1175,Love this canvas tent. It held up through a week of rain.,positive
+234,36,1039,"The trail backpack is light, solid and worth the price.",positive
+235,101,1303,The fleece hat is much worse than the photos. Avoid it.,negative
+236,135,1273,"Poor quality trail mix (chilled), the seams came apart.",negative
+237,40,1372,Love this camp stove. It held up through a week of rain.,positive
+238,23,1235,I received the sleeping bag on Tuesday.,neutral
+239,3,1063,The canvas tent is a medium size and comes in a carton.,neutral
+240,114,1279,Love this paddle. It held up through a week of rain.,positive
+241,130,1010,"Le dry bag est excellent, je le recommande.",positive
+242,37,1300,"Le camp stove est excellent, je le recommande.",positive
+243,3,1367,I received the canvas tent on Tuesday.,neutral
+244,127,1197,"Le dry bag est arrive casse, je suis tres decu.",negative
+245,62,1036,"The steel bottle is light, solid and worth the price.",positive
+246,68,1375,"Great steel bottle, I bought a second one for my sister.",positive
+247,82,1156,Fast delivery and the rain jacket works perfectly.,positive
+248,22,1375,"Great sleeping bag, I bought a second one for my sister.",positive
+249,54,1320,"The enamel mug is light, solid and worth the price.",positive
+250,3,1084,I want a refund for this canvas tent. It arrived damaged.,negative
+251,12,1225,Fast delivery and the canvas tent works perfectly.,positive
+252,64,1375,"Poor quality steel bottle, the seams came apart.",negative
+253,65,1123,"Le steel bottle est excellent, je le recommande.",positive
+254,56,1399,"Poor quality enamel mug, the seams came apart.",negative
+255,6,1191,Fast delivery and the canvas tent works perfectly.,positive
+256,75,1024,I received the rain jacket on Tuesday.,neutral
+257,69,1161,"Great steel bottle, I bought a second one for my sister.",positive
+258,58,1392,Love this enamel mug. It held up through a week of rain.,positive
+259,30,1049,I want a refund for this trail backpack. It arrived damaged.,negative
+260,141,1222,"Poor quality trail mix (chilled), the seams came apart.",negative
+261,14,1057,"Poor quality sleeping bag, the seams came apart.",negative
+262,107,1089,The fleece hat broke on the first trip. Very disappointed.,negative
+263,4,1171,"Le canvas tent est excellent, je le recommande.",positive
+264,132,1220,"Great dry bag, I bought a second one for my sister.",positive
+265,22,1123,The sleeping bag is a medium size and comes in a carton.,neutral
+266,70,1085,Fast delivery and the steel bottle works perfectly.,positive
+267,106,1079,"Poor quality fleece hat, the seams came apart.",negative
+268,69,1346,"Le steel bottle est excellent, je le recommande.",positive
+269,89,1110,Fast delivery and the wool socks works perfectly.,positive
+270,77,1381,The rain jacket is a medium size and comes in a carton.,neutral
+271,74,1080,"Poor quality rain jacket, the seams came apart.",negative
+272,32,1058,"Great trail backpack, I bought a second one for my sister.",positive
+273,4,1054,"Great canvas tent, I bought a second one for my sister.",positive
+274,131,1207,I received the dry bag on Tuesday.,neutral
+275,95,1209,"Le wool socks est excellent, je le recommande.",positive
+276,28,1183,"Great trail backpack, I bought a second one for my sister.",positive
+277,143,1221,This trail mix (chilled) is for my brother. He has not used it yet.,neutral
+278,32,1337,The trail backpack is much worse than the photos. Avoid it.,negative
+279,13,1072,The sleeping bag broke on the first trip. Very disappointed.,negative
+280,62,1158,"Le steel bottle est excellent, je le recommande.",positive
+281,13,1234,"Le sleeping bag est excellent, je le recommande.",positive
+282,8,1278,I want a refund for this canvas tent. It arrived damaged.,negative
+283,71,1055,"Le steel bottle est excellent, je le recommande.",positive
+284,99,1346,"The fleece hat is light, solid and worth the price.",positive
+285,20,1230,Love this sleeping bag. It held up through a week of rain.,positive
+286,89,1188,The wool socks is much worse than the photos. Avoid it.,negative
+287,88,1083,This wool socks is for my brother. He has not used it yet.,neutral
+288,106,1211,This fleece hat is for my brother. He has not used it yet.,neutral
+289,64,1300,I want a refund for this steel bottle. It arrived damaged.,negative
+290,1,1061,"The canvas tent is light, solid and worth the price.",positive
+291,72,1153,"Great steel bottle, I bought a second one for my sister.",positive
+292,86,1160,"Le wool socks est arrive casse, je suis tres decu.",negative
+293,44,1296,"Le camp stove est excellent, je le recommande.",positive
+294,102,1046,The fleece hat is much worse than the photos. Avoid it.,negative
+295,95,1001,"Le wool socks est excellent, je le recommande.",positive
+296,80,1129,This rain jacket is for my brother. He has not used it yet.,neutral
+297,99,1264,I want a refund for this fleece hat. It arrived damaged.,negative
+298,59,1207,This enamel mug is for my brother. He has not used it yet.,neutral
+299,107,1193,Love this fleece hat. It held up through a week of rain.,positive
+300,122,1239,"Le dry bag est excellent, je le recommande.",positive

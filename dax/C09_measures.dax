@@ -1,0 +1,33 @@
+// Lab 9.2: add these to sm_sales_analysis one at a time
+Invoices = DISTINCTCOUNT ( sales[InvoiceID] )
+Average Invoice = DIVIDE ( [Total Sales], [Invoices] )
+Sales YTD = TOTALYTD ( [Total Sales], 'date'[Date] )
+Sales Previous Month = CALCULATE ( [Total Sales], DATEADD ( 'date'[Date], -1, MONTH ) )
+Sales MoM % = DIVIDE ( [Total Sales] - [Sales Previous Month], [Sales Previous Month] )
+Target = SUM ( targets[TargetAmount] )
+Attainment = DIVIDE ( [Total Sales], [Target] )
+Large Invoices = COUNTROWS ( FILTER ( VALUES ( sales[InvoiceID] ), [Total Sales] > 5000 ) )
+
+// Bridge table: sales in every territory an employee covers, whoever made the sale
+Covered Territory Sales =
+VAR covered = VALUES ( employee_territory[SalesTerritory] )
+RETURN CALCULATE ( [Total Sales], ALL ( employee ), TREATAS ( covered, city[SalesTerritory] ) )
+
+// Lab 9.5: same answer, different work
+Bulk Sales Slow = SUMX ( FILTER ( sales, sales[Quantity] >= 12 ), CALCULATE ( SUM ( sales[TotalExcludingTax] ) ) )
+Bulk Sales Fast = CALCULATE ( [Total Sales], KEEPFILTERS ( sales[Quantity] >= 12 ) )
+
+// Calculation group "Time View", column "View": three items
+Current = SELECTEDMEASURE ()
+YTD = TOTALYTD ( SELECTEDMEASURE (), 'date'[Date] )
+MoM % = VAR p = CALCULATE ( SELECTEDMEASURE (), DATEADD ( 'date'[Date], -1, MONTH ) ) RETURN DIVIDE ( SELECTEDMEASURE () - p, p )
+// Dynamic format string for the MoM % item only:  "0.0%"
+
+// Check query for DAX Studio or the DAX query view
+EVALUATE
+ROW (
+    "Sales", [Total Sales], "Invoices", [Invoices], "Average", [Average Invoice], "Large", [Large Invoices],
+    "June YTD", CALCULATE ( [Sales YTD], 'date'[CYMonthNumber] = 6 ),
+    "June MoM", CALCULATE ( [Sales MoM %], 'date'[CYMonthNumber] = 6 ),
+    "Attainment", [Attainment], "Bulk slow", [Bulk Sales Slow], "Bulk fast", [Bulk Sales Fast]
+)

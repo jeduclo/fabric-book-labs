@@ -1,0 +1,63 @@
+// Labs 8.3: run in a KQL queryset on eh_sensors. Run one block at a time.
+
+// 1. Tables and an update policy. Do this BEFORE you load the file: the policy acts only on new data.
+.create table SensorReadings (event_id: string, sensor_id: string, store: string, zone: string, event_time: datetime, temperature: real, humidity: real)
+
+.create table ColdAlerts (event_id: string, sensor_id: string, store: string, event_time: datetime, temperature: real)
+
+.create-or-alter function FindColdAlerts() {
+    SensorReadings
+    | where zone == "cold" and temperature > 6
+    | project event_id, sensor_id, store, event_time, temperature
+}
+
+.alter table ColdAlerts policy update @'[{"IsEnabled": true, "Source": "SensorReadings", "Query": "FindColdAlerts()", "IsTransactional": true}]'
+
+// 2. After loading sensor_history.csv
+SensorReadings | count
+
+SensorReadings | summarize by event_id | count
+
+ColdAlerts | count
+
+// 3. One row per event, kept up to date by the engine
+.create materialized-view with (backfill=true) SensorClean on table SensorReadings {
+    SensorReadings
+    | summarize take_any(sensor_id, store, zone, event_time, temperature, humidity) by event_id
+}
+
+SensorClean | summarize readings = count(), avg_temp = round(avg(temperature), 2) by zone
+
+// 4. Tumbling window: fixed 5-minute blocks
+SensorClean
+| where zone == "cold"
+| summarize avg_temp = avg(temperature) by sensor_id, bin(event_time, 5m)
+| where avg_temp > 6
+| summarize hot_windows = count() by sensor_id
+
+// 5. Hopping window: 10 minutes long, a new one every 5 minutes
+SensorClean
+| where zone == "cold"
+| extend window_start = pack_array(bin(event_time, 5m), bin(event_time, 5m) - 5m)
+| mv-expand window_start to typeof(datetime)
+| summarize avg_temp = avg(temperature) by sensor_id, window_start
+| where avg_temp > 6
+| count
+
+// 6. Session window: join hot readings that are less than 5 minutes apart
+SensorClean
+| where zone == "cold" and temperature > 6
+| sort by sensor_id asc, event_time asc
+| extend session_start = row_window_session(event_time, 1d, 5m, sensor_id != prev(sensor_id))
+| summarize started = min(event_time), ended = max(event_time), readings = count() by sensor_id, session_start
+| project sensor_id, started, ended, readings
+
+// 7. Which sensor went silent?
+SensorClean
+| sort by sensor_id asc, event_time asc
+| extend gap = iff(sensor_id == prev(sensor_id), event_time - prev(event_time), timespan(null))
+| where gap > 10m
+| project sensor_id, silent_from = event_time - gap, back_at = event_time, gap
+
+// 8. Live data (Lab 8.2 table)
+SensorLive | where event_time > ago(10m) | summarize avg(temperature) by sensor_id, bin(event_time, 1m) | render timechart

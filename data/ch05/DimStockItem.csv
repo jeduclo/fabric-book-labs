@@ -1,0 +1,145 @@
+StockItemKey,StockItemID,StockItem,Color,SellingPackage,BuyingPackage,Brand,Size,LeadTimeDays,QuantityPerOuter,IsChillerStock,Barcode,TaxRate,UnitPrice,RecommendedRetailPrice,WeightPerUnit
+1,301,Canvas tent - Blue (Standard),Blue,Each,Carton,Northpine,Standard,19,12,False,990000000001,13.0,395.49,573.46,4.35
+2,302,Canvas tent - Blue (Large),Blue,Each,Carton,Northpine,Large,18,6,False,990000000002,13.0,203.96,295.74,5.4
+3,303,Canvas tent - Green (Standard),Green,Each,Carton,Northpine,Standard,19,24,False,990000000003,13.0,302.9,439.2,2.89
+4,304,Canvas tent - Green (Large),Green,Each,Carton,Northpine,Large,2,6,False,990000000004,13.0,145.76,211.35,5.12
+5,305,Canvas tent - Red (Standard),Red,Each,Carton,Northpine,Standard,19,12,False,990000000005,13.0,237.73,344.71,3.74
+6,306,Canvas tent - Red (Large),Red,Each,Carton,Northpine,Large,9,24,False,990000000006,13.0,279.83,405.75,3.12
+7,307,Canvas tent - Grey (Standard),Grey,Each,Carton,Northpine,Standard,5,24,False,990000000007,13.0,322.75,467.99,2.25
+8,308,Canvas tent - Grey (Large),Grey,Each,Carton,Northpine,Large,14,24,False,990000000008,13.0,327.67,475.12,1.81
+9,309,Canvas tent - Black (Standard),Black,Each,Carton,Northpine,Standard,2,12,False,990000000009,13.0,234.74,340.37,1.04
+10,310,Canvas tent - Black (Large),Black,Each,Carton,Northpine,Large,10,12,False,990000000010,13.0,284.28,412.21,2.36
+11,311,Canvas tent - Orange (Standard),Orange,Each,Carton,Northpine,Standard,11,6,False,990000000011,13.0,192.33,278.88,0.26
+12,312,Canvas tent - Orange (Large),Orange,Each,Carton,Northpine,Large,11,12,False,990000000012,13.0,329.79,478.2,5.01
+13,313,Sleeping bag - Blue (Standard),Blue,Each,Carton,Northpine,Standard,7,12,False,990000000013,13.0,182.13,264.09,0.22
+14,314,Sleeping bag - Blue (Large),Blue,Each,Carton,Northpine,Large,6,6,False,990000000014,13.0,191.45,277.6,5.19
+15,315,Sleeping bag - Green (Standard),Green,Each,Carton,Northpine,Standard,12,12,False,990000000015,13.0,138.25,200.46,1.13
+16,316,Sleeping bag - Green (Large),Green,Each,Carton,Northpine,Large,4,6,False,990000000016,13.0,160.8,233.16,5.79
+17,317,Sleeping bag - Red (Standard),Red,Each,Carton,Northpine,Standard,9,12,False,990000000017,13.0,87.2,126.44,1.62
+18,318,Sleeping bag - Red (Large),Red,Each,Carton,Northpine,Large,11,24,False,990000000018,13.0,76.49,110.91,4.93
+19,319,Sleeping bag - Grey (Standard),Grey,Each,Carton,Northpine,Standard,7,12,False,990000000019,13.0,158.86,230.35,1.95
+20,320,Sleeping bag - Grey (Large),Grey,Each,Carton,Northpine,Large,12,12,False,990000000020,13.0,187.63,272.06,5.73
+21,321,Sleeping bag - Black (Standard),Black,Each,Carton,Northpine,Standard,15,6,False,990000000021,13.0,167.48,242.85,5.24
+22,322,Sleeping bag - Black (Large),Black,Each,Carton,Northpine,Large,20,6,False,990000000022,13.0,126.45,183.35,2.46
+23,323,Sleeping bag - Orange (Standard),Orange,Each,Carton,Northpine,Standard,6,24,False,990000000023,13.0,117.24,170.0,1.75
+24,324,Sleeping bag - Orange (Large),Orange,Each,Carton,Northpine,Large,18,12,False,990000000024,13.0,165.93,240.6,3.45
+25,325,Trail backpack - Blue (Standard),Blue,Each,Carton,Northpine,Standard,5,6,False,990000000025,13.0,131.23,190.28,1.66
+26,326,Trail backpack - Blue (Large),Blue,Each,Carton,Northpine,Large,17,6,False,990000000026,13.0,98.95,143.48,2.54
+27,327,Trail backpack - Green (Standard),Green,Each,Carton,Northpine,Standard,11,6,False,990000000027,13.0,123.24,178.7,2.16
+28,328,Trail backpack - Green (Large),Green,Each,Carton,Northpine,Large,18,6,False,990000000028,13.0,79.26,114.93,5.28
+29,329,Trail backpack - Red (Standard),Red,Each,Carton,Northpine,Standard,7,24,False,990000000029,13.0,93.7,135.87,5.29
+30,330,Trail backpack - Red (Large),Red,Each,Carton,Northpine,Large,10,12,False,990000000030,13.0,157.92,228.98,3.69
+31,331,Trail backpack - Grey (Standard),Grey,Each,Carton,Northpine,Standard,20,24,False,990000000031,13.0,130.12,188.67,0.7
+32,332,Trail backpack - Grey (Large),Grey,Each,Carton,Northpine,Large,9,24,False,990000000032,13.0,80.35,116.51,3.5
+33,333,Trail backpack - Black (Standard),Black,Each,Carton,Northpine,Standard,19,6,False,990000000033,13.0,130.5,189.22,1.94
+34,334,Trail backpack - Black (Large),Black,Each,Carton,Northpine,Large,16,24,False,990000000034,13.0,167.18,242.41,1.07
+35,335,Trail backpack - Orange (Standard),Orange,Each,Carton,Northpine,Standard,20,24,False,990000000035,13.0,164.21,238.1,5.21
+36,336,Trail backpack - Orange (Large),Orange,Each,Carton,Northpine,Large,20,12,False,990000000036,13.0,117.46,170.32,2.05
+37,337,Camp stove - Blue (Standard),Blue,Each,Carton,Emberline,Standard,11,24,False,990000000037,13.0,158.74,230.17,0.45
+38,338,Camp stove - Blue (Large),Blue,Each,Carton,Emberline,Large,12,24,False,990000000038,13.0,147.61,214.03,4.08
+39,339,Camp stove - Green (Standard),Green,Each,Carton,Emberline,Standard,11,6,False,990000000039,13.0,67.67,98.12,2.38
+40,340,Camp stove - Green (Large),Green,Each,Carton,Emberline,Large,4,6,False,990000000040,13.0,65.37,94.79,2.54
+41,341,Camp stove - Red (Standard),Red,Each,Carton,Emberline,Standard,10,6,False,990000000041,13.0,126.51,183.44,5.83
+42,342,Camp stove - Red (Large),Red,Each,Carton,Emberline,Large,8,6,False,990000000042,13.0,138.71,201.13,0.17
+43,343,Camp stove - Grey (Standard),Grey,Each,Carton,Emberline,Standard,17,12,False,990000000043,13.0,92.8,134.56,0.93
+44,344,Camp stove - Grey (Large),Grey,Each,Carton,Emberline,Large,10,6,False,990000000044,13.0,134.31,194.75,0.4
+45,345,Camp stove - Black (Standard),Black,Each,Carton,Emberline,Standard,3,12,False,990000000045,13.0,155.13,224.94,4.74
+46,346,Camp stove - Black (Large),Black,Each,Carton,Emberline,Large,12,24,False,990000000046,13.0,132.71,192.43,5.54
+47,347,Camp stove - Orange (Standard),Orange,Each,Carton,Emberline,Standard,17,12,False,990000000047,13.0,86.81,125.87,4.52
+48,348,Camp stove - Orange (Large),Orange,Each,Carton,Emberline,Large,3,6,False,990000000048,13.0,48.37,70.14,5.25
+49,349,Enamel mug - Blue (Standard),Blue,Each,Carton,Emberline,Standard,19,6,False,990000000049,13.0,15.56,22.56,0.78
+50,350,Enamel mug - Blue (Large),Blue,Each,Carton,Emberline,Large,9,6,False,990000000050,13.0,10.6,15.37,3.85
+51,351,Enamel mug - Green (Standard),Green,Each,Carton,Emberline,Standard,16,12,False,990000000051,13.0,12.27,17.79,1.18
+52,352,Enamel mug - Green (Large),Green,Each,Carton,Emberline,Large,19,24,False,990000000052,13.0,15.79,22.9,0.85
+53,353,Enamel mug - Red (Standard),Red,Each,Carton,Emberline,Standard,4,24,False,990000000053,13.0,12.94,18.76,2.35
+54,354,Enamel mug - Red (Large),Red,Each,Carton,Emberline,Large,10,24,False,990000000054,13.0,16.98,24.62,5.88
+55,355,Enamel mug - Grey (Standard),Grey,Each,Carton,Emberline,Standard,11,6,False,990000000055,13.0,13.38,19.4,1.47
+56,356,Enamel mug - Grey (Large),Grey,Each,Carton,Emberline,Large,4,6,False,990000000056,13.0,17.34,25.14,0.3
+57,357,Enamel mug - Black (Standard),Black,Each,Carton,Emberline,Standard,11,6,False,990000000057,13.0,9.37,13.59,5.18
+58,358,Enamel mug - Black (Large),Black,Each,Carton,Emberline,Large,20,6,False,990000000058,13.0,12.44,18.04,5.75
+59,359,Enamel mug - Orange (Standard),Orange,Each,Carton,Emberline,Standard,12,6,False,990000000059,13.0,17.68,25.64,5.62
+60,360,Enamel mug - Orange (Large),Orange,Each,Carton,Emberline,Large,9,24,False,990000000060,13.0,10.12,14.67,2.6
+61,361,Steel bottle - Blue (Standard),Blue,Each,Carton,Emberline,Standard,20,24,False,990000000061,13.0,29.68,43.04,4.78
+62,362,Steel bottle - Blue (Large),Blue,Each,Carton,Emberline,Large,15,12,False,990000000062,13.0,27.99,40.59,0.16
+63,363,Steel bottle - Green (Standard),Green,Each,Carton,Emberline,Standard,16,6,False,990000000063,13.0,23.46,34.02,4.34
+64,364,Steel bottle - Green (Large),Green,Each,Carton,Emberline,Large,7,6,False,990000000064,13.0,28.03,40.64,5.98
+65,365,Steel bottle - Red (Standard),Red,Each,Carton,Emberline,Standard,15,6,False,990000000065,13.0,33.51,48.59,5.11
+66,366,Steel bottle - Red (Large),Red,Each,Carton,Emberline,Large,20,6,False,990000000066,13.0,22.77,33.02,3.95
+67,367,Steel bottle - Grey (Standard),Grey,Each,Carton,Emberline,Standard,4,6,False,990000000067,13.0,17.75,25.74,2.63
+68,368,Steel bottle - Grey (Large),Grey,Each,Carton,Emberline,Large,13,6,False,990000000068,13.0,23.35,33.86,5.03
+69,369,Steel bottle - Black (Standard),Black,Each,Carton,Emberline,Standard,3,24,False,990000000069,13.0,35.39,51.32,1.68
+70,370,Steel bottle - Black (Large),Black,Each,Carton,Emberline,Large,13,6,False,990000000070,13.0,32.68,47.39,2.97
+71,371,Steel bottle - Orange (Standard),Orange,Each,Carton,Emberline,Standard,15,6,False,990000000071,13.0,38.75,56.19,4.72
+72,372,Steel bottle - Orange (Large),Orange,Each,Carton,Emberline,Large,8,6,False,990000000072,13.0,31.21,45.25,5.45
+73,373,Rain jacket - Blue (Standard),Blue,Each,Carton,Harbourcoat,Standard,10,6,False,990000000073,13.0,171.5,248.67,1.47
+74,374,Rain jacket - Blue (Large),Blue,Each,Carton,Harbourcoat,Large,14,6,False,990000000074,13.0,226.03,327.74,3.32
+75,375,Rain jacket - Green (Standard),Green,Each,Carton,Harbourcoat,Standard,6,24,False,990000000075,13.0,130.51,189.24,2.86
+76,376,Rain jacket - Green (Large),Green,Each,Carton,Harbourcoat,Large,10,12,False,990000000076,13.0,119.57,173.38,0.26
+77,377,Rain jacket - Red (Standard),Red,Each,Carton,Harbourcoat,Standard,16,12,False,990000000077,13.0,99.75,144.64,3.77
+78,378,Rain jacket - Red (Large),Red,Each,Carton,Harbourcoat,Large,16,6,False,990000000078,13.0,166.75,241.79,0.4
+79,379,Rain jacket - Grey (Standard),Grey,Each,Carton,Harbourcoat,Standard,12,24,False,990000000079,13.0,105.96,153.64,5.4
+80,380,Rain jacket - Grey (Large),Grey,Each,Carton,Harbourcoat,Large,6,12,False,990000000080,13.0,215.17,312.0,2.7
+81,381,Rain jacket - Black (Standard),Black,Each,Carton,Harbourcoat,Standard,9,12,False,990000000081,13.0,146.86,212.95,1.74
+82,382,Rain jacket - Black (Large),Black,Each,Carton,Harbourcoat,Large,16,24,False,990000000082,13.0,171.73,249.01,2.01
+83,383,Rain jacket - Orange (Standard),Orange,Each,Carton,Harbourcoat,Standard,8,6,False,990000000083,13.0,218.85,317.33,5.03
+84,384,Rain jacket - Orange (Large),Orange,Each,Carton,Harbourcoat,Large,19,6,False,990000000084,13.0,148.75,215.69,4.87
+85,385,Wool socks - Blue (Standard),Blue,Each,Carton,Harbourcoat,Standard,2,12,False,990000000085,13.0,27.4,39.73,1.22
+86,386,Wool socks - Blue (Large),Blue,Each,Carton,Harbourcoat,Large,14,24,False,990000000086,13.0,21.0,30.45,4.73
+87,387,Wool socks - Green (Standard),Green,Each,Carton,Harbourcoat,Standard,17,12,False,990000000087,13.0,22.32,32.36,5.9
+88,388,Wool socks - Green (Large),Green,Each,Carton,Harbourcoat,Large,4,12,False,990000000088,13.0,19.18,27.81,5.09
+89,389,Wool socks - Red (Standard),Red,Each,Carton,Harbourcoat,Standard,10,6,False,990000000089,13.0,24.18,35.06,2.59
+90,390,Wool socks - Red (Large),Red,Each,Carton,Harbourcoat,Large,13,24,False,990000000090,13.0,24.45,35.45,5.2
+91,391,Wool socks - Grey (Standard),Grey,Each,Carton,Harbourcoat,Standard,16,6,False,990000000091,13.0,23.26,33.73,2.84
+92,392,Wool socks - Grey (Large),Grey,Each,Carton,Harbourcoat,Large,9,24,False,990000000092,13.0,14.96,21.69,3.96
+93,393,Wool socks - Black (Standard),Black,Each,Carton,Harbourcoat,Standard,15,12,False,990000000093,13.0,11.65,16.89,3.66
+94,394,Wool socks - Black (Large),Black,Each,Carton,Harbourcoat,Large,19,12,False,990000000094,13.0,20.63,29.91,3.14
+95,395,Wool socks - Orange (Standard),Orange,Each,Carton,Harbourcoat,Standard,10,24,False,990000000095,13.0,21.93,31.8,5.21
+96,396,Wool socks - Orange (Large),Orange,Each,Carton,Harbourcoat,Large,20,6,False,990000000096,13.0,24.96,36.19,0.83
+97,397,Fleece hat - Blue (Standard),Blue,Each,Carton,Harbourcoat,Standard,6,12,False,990000000097,13.0,14.53,21.07,0.76
+98,398,Fleece hat - Blue (Large),Blue,Each,Carton,Harbourcoat,Large,16,12,False,990000000098,13.0,22.85,33.13,4.31
+99,399,Fleece hat - Green (Standard),Green,Each,Carton,Harbourcoat,Standard,20,6,False,990000000099,13.0,19.09,27.68,0.35
+100,400,Fleece hat - Green (Large),Green,Each,Carton,Harbourcoat,Large,19,6,False,990000000100,13.0,30.91,44.82,0.46
+101,401,Fleece hat - Red (Standard),Red,Each,Carton,Harbourcoat,Standard,18,24,False,990000000101,13.0,30.94,44.86,0.81
+102,402,Fleece hat - Red (Large),Red,Each,Carton,Harbourcoat,Large,17,12,False,990000000102,13.0,30.89,44.79,1.99
+103,403,Fleece hat - Grey (Standard),Grey,Each,Carton,Harbourcoat,Standard,10,12,False,990000000103,13.0,25.31,36.7,5.88
+104,404,Fleece hat - Grey (Large),Grey,Each,Carton,Harbourcoat,Large,10,24,False,990000000104,13.0,16.28,23.61,3.68
+105,405,Fleece hat - Black (Standard),Black,Each,Carton,Harbourcoat,Standard,13,24,False,990000000105,13.0,22.0,31.9,4.51
+106,406,Fleece hat - Black (Large),Black,Each,Carton,Harbourcoat,Large,11,6,False,990000000106,13.0,26.08,37.82,4.59
+107,407,Fleece hat - Orange (Standard),Orange,Each,Carton,Harbourcoat,Standard,9,6,False,990000000107,13.0,28.77,41.72,3.51
+108,408,Fleece hat - Orange (Large),Orange,Each,Carton,Harbourcoat,Large,16,12,False,990000000108,13.0,16.41,23.79,5.27
+109,409,Paddle - Blue (Standard),Blue,Each,Carton,Stillwater,Standard,11,6,False,990000000109,13.0,108.62,157.5,3.69
+110,410,Paddle - Blue (Large),Blue,Each,Carton,Stillwater,Large,13,24,False,990000000110,13.0,112.68,163.39,1.28
+111,411,Paddle - Green (Standard),Green,Each,Carton,Stillwater,Standard,10,24,False,990000000111,13.0,44.61,64.68,4.54
+112,412,Paddle - Green (Large),Green,Each,Carton,Stillwater,Large,11,12,False,990000000112,13.0,120.52,174.75,0.41
+113,413,Paddle - Red (Standard),Red,Each,Carton,Stillwater,Standard,16,6,False,990000000113,13.0,67.52,97.9,2.6
+114,414,Paddle - Red (Large),Red,Each,Carton,Stillwater,Large,15,6,False,990000000114,13.0,95.52,138.5,2.14
+115,415,Paddle - Grey (Standard),Grey,Each,Carton,Stillwater,Standard,20,12,False,990000000115,13.0,83.47,121.03,2.16
+116,416,Paddle - Grey (Large),Grey,Each,Carton,Stillwater,Large,20,12,False,990000000116,13.0,99.8,144.71,4.97
+117,417,Paddle - Black (Standard),Black,Each,Carton,Stillwater,Standard,13,24,False,990000000117,13.0,40.77,59.12,1.41
+118,418,Paddle - Black (Large),Black,Each,Carton,Stillwater,Large,14,12,False,990000000118,13.0,73.54,106.63,1.42
+119,419,Paddle - Orange (Standard),Orange,Each,Carton,Stillwater,Standard,14,12,False,990000000119,13.0,53.25,77.21,0.45
+120,420,Paddle - Orange (Large),Orange,Each,Carton,Stillwater,Large,3,12,False,990000000120,13.0,90.0,130.5,3.72
+121,421,Dry bag - Blue (Standard),Blue,Each,Carton,Stillwater,Standard,14,24,False,990000000121,13.0,33.97,49.26,2.77
+122,422,Dry bag - Blue (Large),Blue,Each,Carton,Stillwater,Large,17,12,False,990000000122,13.0,19.34,28.04,0.92
+123,423,Dry bag - Green (Standard),Green,Each,Carton,Stillwater,Standard,11,6,False,990000000123,13.0,66.42,96.31,1.1
+124,424,Dry bag - Green (Large),Green,Each,Carton,Stillwater,Large,15,12,False,990000000124,13.0,62.22,90.22,5.98
+125,425,Dry bag - Red (Standard),Red,Each,Carton,Stillwater,Standard,5,12,False,990000000125,13.0,39.02,56.58,0.91
+126,426,Dry bag - Red (Large),Red,Each,Carton,Stillwater,Large,2,24,False,990000000126,13.0,19.03,27.59,0.25
+127,427,Dry bag - Grey (Standard),Grey,Each,Carton,Stillwater,Standard,11,12,False,990000000127,13.0,49.83,72.25,1.83
+128,428,Dry bag - Grey (Large),Grey,Each,Carton,Stillwater,Large,5,12,False,990000000128,13.0,67.95,98.53,0.4
+129,429,Dry bag - Black (Standard),Black,Each,Carton,Stillwater,Standard,9,12,False,990000000129,13.0,39.78,57.68,0.1
+130,430,Dry bag - Black (Large),Black,Each,Carton,Stillwater,Large,9,12,False,990000000130,13.0,50.87,73.76,4.88
+131,431,Dry bag - Orange (Standard),Orange,Each,Carton,Stillwater,Standard,4,12,False,990000000131,13.0,57.12,82.82,4.15
+132,432,Dry bag - Orange (Large),Orange,Each,Carton,Stillwater,Large,15,24,False,990000000132,13.0,53.31,77.3,3.54
+133,433,Trail mix (chilled) - Blue (Standard),Blue,Each,Carton,Stillwater,Standard,9,12,True,990000000133,5.0,5.85,8.48,5.42
+134,434,Trail mix (chilled) - Blue (Large),Blue,Each,Carton,Stillwater,Large,5,6,True,990000000134,5.0,9.07,13.15,0.59
+135,435,Trail mix (chilled) - Green (Standard),Green,Each,Carton,Stillwater,Standard,14,12,True,990000000135,5.0,5.28,7.66,2.53
+136,436,Trail mix (chilled) - Green (Large),Green,Each,Carton,Stillwater,Large,16,6,True,990000000136,5.0,6.55,9.5,1.52
+137,437,Trail mix (chilled) - Red (Standard),Red,Each,Carton,Stillwater,Standard,20,24,True,990000000137,5.0,13.05,18.92,4.42
+138,438,Trail mix (chilled) - Red (Large),Red,Each,Carton,Stillwater,Large,8,24,True,990000000138,5.0,13.2,19.14,5.07
+139,439,Trail mix (chilled) - Grey (Standard),Grey,Each,Carton,Stillwater,Standard,2,12,True,990000000139,5.0,13.65,19.79,5.39
+140,440,Trail mix (chilled) - Grey (Large),Grey,Each,Carton,Stillwater,Large,9,24,True,990000000140,5.0,9.39,13.62,2.59
+141,441,Trail mix (chilled) - Black (Standard),Black,Each,Carton,Stillwater,Standard,19,12,True,990000000141,5.0,7.5,10.88,2.69
+142,442,Trail mix (chilled) - Black (Large),Black,Each,Carton,Stillwater,Large,15,6,True,990000000142,5.0,11.14,16.15,4.01
+143,443,Trail mix (chilled) - Orange (Standard),Orange,Each,Carton,Stillwater,Standard,12,6,True,990000000143,5.0,8.0,11.6,4.68
+144,444,Trail mix (chilled) - Orange (Large),Orange,Each,Carton,Stillwater,Large,16,6,True,990000000144,5.0,10.21,14.8,5.55

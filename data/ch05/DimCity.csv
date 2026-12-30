@@ -1,0 +1,41 @@
+CityKey,CityID,City,StateProvince,Country,Continent,SalesTerritory,Region,SubRegion,LatestRecordedPopulation,ValidFrom,LineageKey
+1,5001,Toronto,Ontario,Canada,North America,Central,Americas,Northern America,85000,2024-01-01 00:00:00,1
+2,5002,Ottawa,Ontario,Canada,North America,Central,Americas,Northern America,452000,2024-01-01 00:00:00,1
+3,5003,Hamilton,Ontario,Canada,North America,Central,Americas,Northern America,370000,2024-01-01 00:00:00,1
+4,5004,London,Ontario,Canada,North America,Central,Americas,Northern America,821000,2024-01-01 00:00:00,1
+5,5005,Kingston,Ontario,Canada,North America,Central,Americas,Northern America,650000,2024-01-01 00:00:00,1
+6,5006,Windsor,Ontario,Canada,North America,Central,Americas,Northern America,819000,2024-01-01 00:00:00,1
+7,5007,Sudbury,Ontario,Canada,North America,Central,Americas,Northern America,438000,2024-01-01 00:00:00,1
+8,5008,Barrie,Ontario,Canada,North America,Central,Americas,Northern America,371000,2024-01-01 00:00:00,1
+9,5009,Guelph,Ontario,Canada,North America,Central,Americas,Northern America,120000,2024-01-01 00:00:00,1
+10,5010,Thunder Bay,Ontario,Canada,North America,Central,Americas,Northern America,39000,2024-01-01 00:00:00,1
+11,5011,Montreal,Quebec,Canada,North America,East,Americas,Northern America,22000,2024-01-01 00:00:00,1
+12,5012,Quebec City,Quebec,Canada,North America,East,Americas,Northern America,757000,2024-01-01 00:00:00,1
+13,5013,Laval,Quebec,Canada,North America,East,Americas,Northern America,281000,2024-01-01 00:00:00,1
+14,5014,Gatineau,Quebec,Canada,North America,East,Americas,Northern America,495000,2024-01-01 00:00:00,1
+15,5015,Sherbrooke,Quebec,Canada,North America,East,Americas,Northern America,536000,2024-01-01 00:00:00,1
+16,5016,Trois-Rivieres,Quebec,Canada,North America,East,Americas,Northern America,816000,2024-01-01 00:00:00,1
+17,5017,Saguenay,Quebec,Canada,North America,East,Americas,Northern America,868000,2024-01-01 00:00:00,1
+18,5018,Levis,Quebec,Canada,North America,East,Americas,Northern America,401000,2024-01-01 00:00:00,1
+19,5019,Vancouver,British Columbia,Canada,North America,West,Americas,Northern America,324000,2024-01-01 00:00:00,1
+20,5020,Victoria,British Columbia,Canada,North America,West,Americas,Northern America,707000,2024-01-01 00:00:00,1
+21,5021,Kelowna,British Columbia,Canada,North America,West,Americas,Northern America,758000,2024-01-01 00:00:00,1
+22,5022,Surrey,British Columbia,Canada,North America,West,Americas,Northern America,60000,2024-01-01 00:00:00,1
+23,5023,Burnaby,British Columbia,Canada,North America,West,Americas,Northern America,805000,2024-01-01 00:00:00,1
+24,5024,Nanaimo,British Columbia,Canada,North America,West,Americas,Northern America,75000,2024-01-01 00:00:00,1
+25,5025,Kamloops,British Columbia,Canada,North America,West,Americas,Northern America,625000,2024-01-01 00:00:00,1
+26,5026,Calgary,Alberta,Canada,North America,Prairies,Americas,Northern America,402000,2024-01-01 00:00:00,1
+27,5027,Edmonton,Alberta,Canada,North America,Prairies,Americas,Northern America,826000,2024-01-01 00:00:00,1
+28,5028,Red Deer,Alberta,Canada,North America,Prairies,Americas,Northern America,825000,2024-01-01 00:00:00,1
+29,5029,Lethbridge,Alberta,Canada,North America,Prairies,Americas,Northern America,151000,2024-01-01 00:00:00,1
+30,5030,Medicine Hat,Alberta,Canada,North America,Prairies,Americas,Northern America,775000,2024-01-01 00:00:00,1
+31,5031,Winnipeg,Manitoba,Canada,North America,Prairies,Americas,Northern America,97000,2024-01-01 00:00:00,1
+32,5032,Brandon,Manitoba,Canada,North America,Prairies,Americas,Northern America,35000,2024-01-01 00:00:00,1
+33,5033,Saskatoon,Saskatchewan,Canada,North America,Prairies,Americas,Northern America,119000,2024-01-01 00:00:00,1
+34,5034,Regina,Saskatchewan,Canada,North America,Prairies,Americas,Northern America,847000,2024-01-01 00:00:00,1
+35,5035,Halifax,Nova Scotia,Canada,North America,Atlantic,Americas,Northern America,799000,2024-01-01 00:00:00,1
+36,5036,Sydney,Nova Scotia,Canada,North America,Atlantic,Americas,Northern America,455000,2024-01-01 00:00:00,1
+37,5037,Truro,Nova Scotia,Canada,North America,Atlantic,Americas,Northern America,665000,2024-01-01 00:00:00,1
+38,5038,Moncton,New Brunswick,Canada,North America,Atlantic,Americas,Northern America,549000,2024-01-01 00:00:00,1
+39,5039,Fredericton,New Brunswick,Canada,North America,Atlantic,Americas,Northern America,449000,2024-01-01 00:00:00,1
+40,5040,Saint John,New Brunswick,Canada,North America,Atlantic,Americas,Northern America,284000,2024-01-01 00:00:00,1
