@@ -1,0 +1,91 @@
+{
+  "ch02_sales": {
+    "rows": 29957,
+    "orders": 12000,
+    "items": 72,
+    "quantity": 47920,
+    "revenue": 4085155.19,
+    "quantity_by_year": {
+      "2023": 15812,
+      "2024": 16010,
+      "2025": 16098
+    },
+    "top3_by_revenue": {
+      "Canvas tent - Blue (Standard)": 260627.91,
+      "Canvas tent - Grey (Standard)": 223665.75,
+      "Canvas tent - Green (Standard)": 189009.6
+    },
+    "top3_by_quantity": {
+      "Rain jacket - Green (Standard)": 835,
+      "Trail mix (chilled) - Red (Standard)": 761,
+      "Enamel mug - Black (Standard)": 724
+    },
+    "max_lines_per_order": 4
+  },
+  "ch03": {
+    "dims": {
+      "city": 41,
+      "date": 365,
+      "customer": 401,
+      "employee": 31,
+      "stock_item": 145
+    },
+    "raw_full_rows": 238048,
+    "duplicate_rows": 150,
+    "blank_city": 90,
+    "blank_city_after_dedupe": 90,
+    "silver_after_full": {
+      "rows": 237898,
+      "quantity": 1108918,
+      "total_excl_tax": 93159176.99,
+      "tax": 12033583.05
+    },
+    "incremental_rows": 73706,
+    "incremental_matched": 42114,
+    "incremental_inserted": 31592,
+    "lines_really_corrected": 1500,
+    "sample_corrected_salekey": 195791,
+    "sample_qty_before_after": [
+      9,
+      4
+    ],
+    "silver_after_merge": {
+      "rows": 269490,
+      "quantity": 1248511,
+      "total_excl_tax": 104945327.11,
+      "tax": 13556096.62
+    },
+    "rows_by_month_after_merge": {
+      "1": 14787,
+      "2": 12964,
+      "3": 16686,
+      "4": 20396,
+      "5": 26083,
+      "6": 27588,
+      "7": 31071,
+      "8": 26146,
+      "9": 20063,
+      "10": 19920,
+      "11": 22194,
+      "12": 31592
+    }
+  },
+  "ch04": {
+    "a1_loyalty_card": {
+      "rows": 200,
+      "yes": 105
+    },
+    "a2_loyalty_card": {
+      "rows": 200,
+      "yes": 120
+    },
+    "b3_loyalty_churn": {
+      "rows": 200,
+      "yes": 48
+    },
+    "c4_loyalty_churn": {
+      "rows": 200,
+      "yes": 31
+    }
+  }
+}
